@@ -1,0 +1,9 @@
+## USE case of pandas
+
+*Data Cleaning
+*Data Analysis
+*Data Visualization
+*Data Aggregation
+*File Handling
+*Data Filtering and Selection
+*Time and Series Analsis
